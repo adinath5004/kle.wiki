@@ -1,0 +1,34 @@
+| Project name | Auto shoe polishing machine |
+| ------------ | ---------------------------
+| Group no  | F.5 |
+ 
+| SN. | Name | Address | Hobbies | Interested | Photo |
+| --- | ---- | ------- | ------- | ---------- | ----- |
+| 01. | Adinath Gurav | Manakapur | Traveling,listen music | Indian arm forces |
+| 02. | Prajwal Patil | Mudhol | Playing cricket | UPSE services |
+| 03. | Vijay Yaligar | Belagavi | Writing | Designing |
+| 04. | Tahzjen Mujawar | Belagavi | Reading books,sewing | Develop a more active lifestyle |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
