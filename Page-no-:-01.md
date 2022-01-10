@@ -4,9 +4,9 @@
  
 | SN. | Name | Address | Hobbies | Interested | Photo |
 | --- | ---- | ------- | ------- | ---------- | ----- |
-| 01. | Adinath Gurav | Manakapur | Traveling,listen music | Indian arm forces |
-| 02. | Prajwal Patil | Mudhol | Playing cricket | UPSE services |
-| 03. | Vijay Yaligar | Dharwad | Currency collection | Learn photography and video graphic skills |
+| 01. | Adinath G Gurav | Manakapur | Traveling,listen music | Indian arm forces |
+| 02. | Prajwal S B Patil | Mudhol | Playing cricket | UPSE services |
+| 03. | Vijay K Yaligar | Dharwad | Currency collection | Learn photography and video graphic skills |
 | 04. | Tahzjen Mujawar | Belagavi | Reading books,sewing | Develop a more active lifestyle |
 
 
