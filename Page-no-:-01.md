@@ -1,4 +1,4 @@
-| Project name | Auto shoe polishing machine |
+| Project name | Automatic shoe polishing machine |
 | ------------ | ---------------------------
 | Group no  | F.5 |
  
