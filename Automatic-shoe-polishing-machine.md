@@ -1,8 +1,10 @@
 ## Need statement:
  Automatic shoe polishing machine.
 ****
-1.1 QUESTION AND ANSWERS:
+1.1 QUESTION AND ANSWERS : 
 
+                                                                  Table 1: Question and answer
+                          
 | SI | Questions | Answers | Objective / Function / constraint |
 | -- | --------- | ------- | --------- |
 | 01.| Automatic shoe machine is fully automatic | The machine is fully automatic | Object |
