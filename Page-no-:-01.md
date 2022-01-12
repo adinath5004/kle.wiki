@@ -8,6 +8,7 @@
 | 02. | Prajwal S B Patil | Mudhol | Playing cricket | UPSC services |
 | 03. | Vijay K Yaligar | Dharwad | Currency collection | Learn photography and video graphic skills |
 | 04. | Tahzeen J Mujawar | Belagavi | Reading books,sewing | Develop a more active lifestyle |
+| 05. | Om L Kotagi | Belagavi | skeching,piaying football | intretreneui |
 
 
 
