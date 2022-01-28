@@ -1,5 +1,7 @@
 ## Need statement: 
-  automatic shoe polishing machine.
+  A hotel at Hubballi is interested in putting up an automatic shoe polisher as a part of their service to the customers. and are asking you to make ready one at a lower price.
+
+
 ***
 1.1 Question and answers:
 
