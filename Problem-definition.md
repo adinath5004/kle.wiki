@@ -25,6 +25,9 @@ Table 2: observation
 | 3 | Affordable |
 | 4 | Speed |
 
+## Problem definition for the objective : 
+            The machine has fully automatic, affordable as well as it acts as friendly and safety is more.
+
 ***
 ## 1.4 Identifying constraint's:
 Table 4: Identifying constraints
@@ -36,6 +39,9 @@ Table 4: Identifying constraints
 | 4 | it contains 1 lit liquid |
 | 5 | 3 brushes in the machine |
 | 6 | 5 minute time is taken for polishing pair of shoes |
+
+## Problem definition for the constraint : 
+         The cost of the machine is nearly 3000 rupees. The Machine contains 3 brushes in a dispenser 1 lit liquid filed and each pair of shoes it taken at least 5 min
 *** 
 ## 1.5 Established function's:
 Table 5: Established functions
@@ -44,4 +50,7 @@ Table 5: Established functions
 | 1 | Automatic shoe polishing machine should squeeze or rub the polish when the shoe is placed.|
 | 2 | It should brush the shoe after squeezing or rubbing the polish.|
 | 3 | It should be fully automated.|
+
+## Problem definition for functions : 
+          The machine has to squeeze or rubs the polish after polishing the shoe it brushes the shoe
 
