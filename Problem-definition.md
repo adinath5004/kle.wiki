@@ -56,6 +56,6 @@ Table 5: Established functions
 
 ***
 ## REVISED PROBLEM DEFINITION : 
-          Design an automatic shoe polishing machine that is safe, stable, affordable, and of low cost and should be easily user interface. Further, it should rub or squeeze the polish and brush the shoe and should be fully automated”
+          Design an automatic shoe polishing machine that is safe, stable, affordable, and of low cost and should be easily user interface. Further, it should rub or squeeze the polish and brush the shoe and should be fully automated 
 
 
