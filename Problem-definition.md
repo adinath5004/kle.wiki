@@ -54,3 +54,8 @@ Table 5: Established functions
 ## Problem definition for functions : 
           The machine has to squeeze or rubs the polish after polishing the shoe it brushes the shoe
 
+***
+## REVISED PROBLEM DEFINITION : 
+          Design an automatic shoe polishing machine that is safe, stable, affordable, and of low cost and should be easily user interface. Further, it should rub or squeeze the polish and brush the shoe and should be fully automated”
+
+
